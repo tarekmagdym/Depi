@@ -1,0 +1,29 @@
+import { Routes } from '@angular/router';
+import { Home } from './home/home';
+import { ContactUs } from './contact-us/contact-us';
+import { About } from './about/about';
+import { Attraction } from './attraction/attraction';
+import { Login } from './login/login';
+import { SignUp } from './sign-up/sign-up';
+import { NotFound } from './not-found/not-found';
+import { Symbols } from './symbols/symbols';
+import { DetailsPage } from './details-page/details-page';
+import { BookNow } from './Bokking/book-now/book-now';
+import { Details } from './Bokking/details/details';
+import { Confirmation } from './Bokking/confirmation/confirmation';
+
+export const routes: Routes = [
+    { path: '', component: Home },
+    {path: '', redirectTo : 'home' , pathMatch: 'full'},
+    { path: 'about', component: About },
+    { path: 'attractions', component: Attraction },
+    { path: 'contact-us', component: ContactUs },
+    { path: 'login', component: Login },
+    { path: 'sign-up', component: SignUp },
+    { path: 'symbols', component: Symbols },
+    { path: 'details', component: DetailsPage },
+    { path: 'book', component: BookNow },
+    { path: 'book/details', component: Details },
+    { path: 'book/confirmation', component: Confirmation },
+    { path: '**', component: NotFound }
+];
